@@ -1,5 +1,4 @@
-<!-- Replace the monogram with an approved portrait when available. -->
-<img src="./avatar.svg" width="64" height="64" align="right" alt="ZY monogram">
+<img src="./avatar.jpg" width="64" height="64" align="right" alt="Side profile of Zeyu Yang">
 
 # Zeyu Yang
 
