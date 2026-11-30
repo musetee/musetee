@@ -7,10 +7,11 @@ PhD student at Heidelberg University working on multimodal medical imaging and p
 - **Medical imaging:** [seg2med](https://doi.org/10.1088/1361-6560/ae2738) — anatomy-guided synthesis of CT and MR images. [![Phys. Med. Biol. 2025](https://img.shields.io/badge/Phys._Med._Biol._2025-first--author-1f6feb)](https://doi.org/10.1088/1361-6560/ae2738)
 - **AI agents:** [MuseHive](https://github.com/musetee/musehive) — an agent swarm project exploring coordination between AI agents.
 
-## Live demos
+## Live demos & apps
 
 [![MuseHive live demo](https://img.shields.io/badge/🐝_LIVE_DEMO-watch_the_bees_fly%2C_no_install_needed-e05d44?style=for-the-badge)](https://musetee.org/musehive/demo/)
 [![seg2med live demo](https://img.shields.io/badge/🧪_LIVE_DEMO-try_seg2med_in_your_browser%2C_no_install_needed-e05d44?style=for-the-badge)](https://seg2med.musetee.org/)
+[![Pad Studio web app](https://img.shields.io/badge/🎮_PAD_STUDIO-edit_gamepad_mappings%2C_no_install_needed-e05d44?style=for-the-badge)](https://musetee.org/gamepad-vibe-coding/)
 
 ## Toolbox
 
