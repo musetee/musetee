@@ -1,8 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=190&section=header&text=Zeyu%20Yang&fontSize=52&fontColor=fff&animation=fadeIn&fontAlignY=36&desc=medical%20imaging%20%C3%97%20AI%20agent%20systems&descAlignY=60&descSize=18" alt="header"/>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=PhD+student+at+Heidelberg+University;Multimodal+medical+image+synthesis;Physics-guided+image+processing;Building+AI+agent+swarms" alt="typing intro"/>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141e30,100:243b55&height=160&section=header&text=Zeyu%20Yang&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=medical%20imaging%20%C3%97%20AI%20agent%20systems&descAlignY=62&descSize=16" alt="header"/>
 
 <img src="./avatar.jpg" width="72" height="72" align="right" alt="Side profile of Zeyu Yang">
 
@@ -22,17 +18,9 @@ PhD student at Heidelberg University working on multimodal medical imaging and p
   <img src="https://skillicons.dev/icons?i=python,pytorch,bash,git,github,linux,docker,latex" alt="toolbox"/>
 </p>
 
-## GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=musetee&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=888" alt="GitHub stats"/>
-  <img height="165" src="https://streak-stats.demolab.com?user=musetee&theme=transparent&hide_border=true&ring=58a6ff&fire=e05d44&currStreakLabel=58a6ff" alt="contribution streak"/>
-</p>
-
 <p align="center">
   <a href="https://musetee.org/">Personal site · musetee.org</a> ·
-  <a href="mailto:musetee@gmail.com">Email</a> ·
-  <img src="https://komarev.com/ghpvc/?username=musetee&color=58a6ff&style=flat&label=visitors" alt="profile views"/>
+  <a href="mailto:musetee@gmail.com">Email</a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" alt="footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141e30,100:243b55&height=90&section=footer" alt="footer"/>
