@@ -9,8 +9,13 @@ PhD student at Heidelberg University working on multimodal medical imaging and p
 
 ## Live demos & apps
 
-[![MuseHive live demo](https://img.shields.io/badge/🐝_LIVE_DEMO-watch_the_bees_fly%2C_no_install_needed-e05d44?style=for-the-badge)](https://musetee.org/musehive/demo/)
+**Research**
+
 [![seg2med live demo](https://img.shields.io/badge/🧪_LIVE_DEMO-try_seg2med_in_your_browser%2C_no_install_needed-e05d44?style=for-the-badge)](https://seg2med.musetee.org/)
+
+**Personal projects**
+
+[![MuseHive live demo](https://img.shields.io/badge/🐝_LIVE_DEMO-watch_the_bees_fly%2C_no_install_needed-e05d44?style=for-the-badge)](https://musetee.org/musehive/demo/)
 [![Pad Studio web app](https://img.shields.io/badge/🎮_PAD_STUDIO-edit_gamepad_mappings%2C_no_install_needed-e05d44?style=for-the-badge)](https://musetee.org/gamepad-vibe-coding/)
 
 ## Toolbox
