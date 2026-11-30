@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141e30,100:243b55&height=160&section=header&text=Zeyu%20Yang&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=medical%20imaging%20%C3%97%20AI%20agent%20systems&descAlignY=62&descSize=16" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9a3412,100:ea580c&height=160&section=header&text=Zeyu%20Yang&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=medical%20imaging%20%C3%97%20AI%20agent%20systems&descAlignY=62&descSize=16" alt="header"/>
 
 <img src="./avatar.jpg" width="72" height="72" align="right" alt="Side profile of Zeyu Yang">
 
@@ -24,4 +24,4 @@ PhD student at Heidelberg University working on multimodal medical imaging and p
   <a href="mailto:musetee@gmail.com">Email</a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141e30,100:243b55&height=90&section=footer" alt="footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9a3412,100:ea580c&height=90&section=footer" alt="footer"/>
