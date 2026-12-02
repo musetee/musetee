@@ -14,7 +14,7 @@ Self-contained browser sandboxes (16:9 deck & scroll modes, light/dark, EN/ä¸­æ–
 | Playground | Topic | What you can try |
 | --- | --- | --- |
 | [**MRI Physics Lab**](https://musetee.org/playgrounds/mri-physics.html) | T1 / T2 / FLAIR | Drag 3.0T TR, TE & TI knobs with live Bloch curves and a brain phantom showing why periventricular MS lesions need FLAIR |
-| [**3D Diffusion UNet X-Ray**](https://musetee.org/playgrounds/rflow-unet.html) | NVIDIA rflow-mr-brain | Inspect a 180.5M 4-stage 3D latent UNet, mute deep 3D self-attention live, and compare 30-step Rectified Flow vs. DDPM |
+| [**3D Diffusion UNet X-Ray**](https://musetee.org/playgrounds/rflow-unet.html) | [NVIDIA rflow-mr-brain](https://huggingface.co/nvidia/NV-Generate-MR-Brain) | Inspect a 180.5M 4-stage 3D latent UNet, mute deep 3D self-attention live, and compare 30-step Rectified Flow vs. DDPM |
 | [**Mobius Dissection Lab**](https://musetee.org/playgrounds/mobius.html) | Methodology | Trim excess glue into a minimal loop without cutting trust baselines, plus problem-funnel & rebuttal cases |
 
 ## Live demos & apps
