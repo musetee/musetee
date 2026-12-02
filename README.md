@@ -7,16 +7,23 @@ PhD student at Heidelberg University working on multimodal medical imaging and p
 - **Medical imaging:** [seg2med](https://doi.org/10.1088/1361-6560/ae2738) — anatomy-guided synthesis of CT and MR images. [![Phys. Med. Biol. 2025](https://img.shields.io/badge/Phys._Med._Biol._2025-first--author-1f6feb)](https://doi.org/10.1088/1361-6560/ae2738)
 - **AI agents:** [MuseHive](https://github.com/musetee/musehive) — an agent swarm project exploring coordination between AI agents.
 
+## Interactive playgrounds
+
+Self-contained browser sandboxes (16:9 deck & scroll modes, light/dark, EN/中文 — no install needed):
+
+| Playground | Topic | What you can try |
+| --- | --- | --- |
+| [**MRI Physics Lab**](https://musetee.org/playgrounds/mri-physics.html) | T1 / T2 / FLAIR | Drag 3.0T TR, TE & TI knobs with live Bloch curves and a brain phantom showing why periventricular MS lesions need FLAIR |
+| [**3D Diffusion UNet X-Ray**](https://musetee.org/playgrounds/rflow-unet.html) | NVIDIA rflow-mr-brain | Inspect a 180.5M 4-stage 3D latent UNet, mute deep 3D self-attention live, and compare 30-step Rectified Flow vs. DDPM |
+| [**Mobius Dissection Lab**](https://musetee.org/playgrounds/mobius.html) | Methodology | Trim excess glue into a minimal loop without cutting trust baselines, plus problem-funnel & rebuttal cases |
+
 ## Live demos & apps
 
-**Research**
-
-[![seg2med live demo](https://img.shields.io/badge/🧪_LIVE_DEMO-try_seg2med_in_your_browser%2C_no_install_needed-e05d44?style=for-the-badge)](https://seg2med.musetee.org/)
-
-**Personal projects**
-
-[![MuseHive live demo](https://img.shields.io/badge/🐝_LIVE_DEMO-watch_the_bees_fly%2C_no_install_needed-e05d44?style=for-the-badge)](https://musetee.org/musehive/demo/)
-[![Pad Studio web app](https://img.shields.io/badge/🎮_PAD_STUDIO-edit_gamepad_mappings%2C_no_install_needed-e05d44?style=for-the-badge)](https://musetee.org/gamepad-vibe-coding/)
+| App | Area | Description |
+| --- | --- | --- |
+| [**seg2med Live Demo**](https://seg2med.musetee.org/) | Research | Try anatomy-guided CT/MR synthesis in your browser, no install needed |
+| [**MuseHive Demo**](https://musetee.org/musehive/demo/) | AI agents | Interactive browser view of multi-agent swarm coordination |
+| [**Pad Studio**](https://musetee.org/gamepad-vibe-coding/) | Tools | Web app for editing gamepad-to-IDE vibe-coding mappings |
 
 ## Toolbox
 
