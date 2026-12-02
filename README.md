@@ -28,6 +28,7 @@ Visual explainers &amp; independent teardowns I built to study classic imaging p
 | --- | --- | --- |
 | **MRI Physics Lab** | Classic 3.0T Bloch equations: drag TR, TE &amp; TI knobs on a brain phantom to see why periventricular MS lesions need FLAIR | [![Playground](https://img.shields.io/badge/Playground-ea580c?style=flat)](https://musetee.org/playgrounds/mri-physics.html) |
 | **NVIDIA `rflow-mr-brain` X-Ray** | Independent walkthrough of NVIDIA's open-source 180.5M 4-stage 3D latent UNet, 3D self-attention cost, and 30-step Rectified Flow | [![Playground](https://img.shields.io/badge/Playground-ea580c?style=flat)](https://musetee.org/playgrounds/rflow-unet.html) [![NVIDIA Model](https://img.shields.io/badge/Hugging_Face-rflow--mr--brain-475569?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/nvidia/NV-Generate-MR-Brain) |
+| **diffct CT Lab** | Interactive walkthrough of Yipeng Sun et al.'s differentiable CT library: paint phantoms for live Siddon FBP/CGLS/TV, orbit 3D trajectories, and heal scanner drift via geometry VJP | [![Playground](https://img.shields.io/badge/Playground-ea580c?style=flat)](https://musetee.org/playgrounds/diffct.html) [![GitHub](https://img.shields.io/badge/GitHub-sypsyp97%2Fdiffct-475569?style=flat&logo=github&logoColor=white)](https://github.com/sypsyp97/diffct) |
 
 ## Toolbox
 
