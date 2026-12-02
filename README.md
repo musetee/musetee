@@ -5,7 +5,7 @@
 PhD student at Heidelberg University working on multimodal medical imaging and physics-guided image processing, and exploring AI agent systems.
 
 <p>
-  <a href="https://musetee.org/"><img src="https://img.shields.io/badge/Personal_Site-musetee.org-2f6f62?style=flat" alt="Personal Site"/></a>
+  <a href="https://musetee.org/"><img src="https://img.shields.io/badge/Personal_Site-musetee.org-ea580c?style=flat" alt="Personal Site"/></a>
   <a href="mailto:musetee@gmail.com"><img src="https://img.shields.io/badge/Email-musetee%40gmail.com-475569?style=flat" alt="Email"/></a>
 </p>
 
@@ -15,9 +15,9 @@ PhD student at Heidelberg University working on multimodal medical imaging and p
 
 | Project | Description | Links |
 | --- | --- | --- |
-| **seg2med** | Anatomy-guided CT &amp; MR synthesis: paint abdominal organs to test PhysioSynth physics priors, or run the real 3D &amp; GPU DDPM | [![Playground](https://img.shields.io/badge/Playground-2f6f62?style=flat)](https://musetee.org/playgrounds/seg2med.html) [![Live 3D Demo](https://img.shields.io/badge/Live_3D_Demo-2563eb?style=flat)](https://seg2med.musetee.org/) [![Paper](https://img.shields.io/badge/Paper-PMB_2025-475569?style=flat)](https://doi.org/10.1088/1361-6560/ae2738) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Space-475569?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/Zeyu0601/seg2med-demo) |
+| **seg2med** | Anatomy-guided CT &amp; MR synthesis: paint abdominal organs to test PhysioSynth physics priors, or run the real 3D &amp; GPU DDPM | [![Playground](https://img.shields.io/badge/Playground-ea580c?style=flat)](https://musetee.org/playgrounds/seg2med.html) [![Live 3D Demo](https://img.shields.io/badge/Live_3D_Demo-2563eb?style=flat)](https://seg2med.musetee.org/) [![Paper](https://img.shields.io/badge/Paper-PMB_2025-475569?style=flat)](https://doi.org/10.1088/1361-6560/ae2738) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Space-475569?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/Zeyu0601/seg2med-demo) |
 | **MuseHive** | Multi-agent swarm console exploring how AI agents coordinate on shared tasks | [![Live Demo](https://img.shields.io/badge/Live_Demo-2563eb?style=flat)](https://musetee.org/musehive/demo/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-475569?style=flat&logo=github&logoColor=white)](https://github.com/musetee/musehive) |
-| **Mobius** | First-principles &amp; Occam's razor interactive bench: trim excess glue into a minimal loop without cutting trust baselines | [![Playground](https://img.shields.io/badge/Playground-2f6f62?style=flat)](https://musetee.org/playgrounds/mobius.html) |
+| **Mobius** | First-principles &amp; Occam's razor interactive bench: trim excess glue into a minimal loop without cutting trust baselines | [![Playground](https://img.shields.io/badge/Playground-ea580c?style=flat)](https://musetee.org/playgrounds/mobius.html) |
 | **Pad Studio** | Web app for editing gamepad-to-IDE vibe-coding mappings | [![Web App](https://img.shields.io/badge/Web_App-2563eb?style=flat)](https://musetee.org/gamepad-vibe-coding/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-475569?style=flat&logo=github&logoColor=white)](https://github.com/musetee/gamepad-vibe-coding) |
 
 ## Interactive study notes
@@ -26,8 +26,8 @@ Visual explainers &amp; independent teardowns I built to study classic imaging p
 
 | Explainer | What it walks through | Links |
 | --- | --- | --- |
-| **MRI Physics Lab** | Classic 3.0T Bloch equations: drag TR, TE &amp; TI knobs on a brain phantom to see why periventricular MS lesions need FLAIR | [![Playground](https://img.shields.io/badge/Playground-2f6f62?style=flat)](https://musetee.org/playgrounds/mri-physics.html) |
-| **NVIDIA `rflow-mr-brain` X-Ray** | Independent walkthrough of NVIDIA's open-source 180.5M 4-stage 3D latent UNet, 3D self-attention cost, and 30-step Rectified Flow | [![Playground](https://img.shields.io/badge/Playground-2f6f62?style=flat)](https://musetee.org/playgrounds/rflow-unet.html) [![NVIDIA Model](https://img.shields.io/badge/Hugging_Face-rflow--mr--brain-475569?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/nvidia/NV-Generate-MR-Brain) |
+| **MRI Physics Lab** | Classic 3.0T Bloch equations: drag TR, TE &amp; TI knobs on a brain phantom to see why periventricular MS lesions need FLAIR | [![Playground](https://img.shields.io/badge/Playground-ea580c?style=flat)](https://musetee.org/playgrounds/mri-physics.html) |
+| **NVIDIA `rflow-mr-brain` X-Ray** | Independent walkthrough of NVIDIA's open-source 180.5M 4-stage 3D latent UNet, 3D self-attention cost, and 30-step Rectified Flow | [![Playground](https://img.shields.io/badge/Playground-ea580c?style=flat)](https://musetee.org/playgrounds/rflow-unet.html) [![NVIDIA Model](https://img.shields.io/badge/Hugging_Face-rflow--mr--brain-475569?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/nvidia/NV-Generate-MR-Brain) |
 
 ## Toolbox
 
