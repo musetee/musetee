@@ -13,6 +13,7 @@ Self-contained browser sandboxes (16:9 deck & scroll modes, light/dark, EN/中�
 
 | Playground | Topic | What you can try |
 | --- | --- | --- |
+| [**seg2med**](https://musetee.org/playgrounds/seg2med.html) · [Live 3D Demo](https://seg2med.musetee.org/) | Anatomy → Physics → Diffusion | Paint organs on an abdominal phantom, watch PhysioSynth generate CT/T1/T2 priors, mute physics, or launch the real 3D & GPU DDPM demo |
 | [**MRI Physics Lab**](https://musetee.org/playgrounds/mri-physics.html) | T1 / T2 / FLAIR | Drag 3.0T TR, TE & TI knobs with live Bloch curves and a brain phantom showing why periventricular MS lesions need FLAIR |
 | [**3D Diffusion UNet X-Ray**](https://musetee.org/playgrounds/rflow-unet.html) | [NVIDIA rflow-mr-brain](https://huggingface.co/nvidia/NV-Generate-MR-Brain) | Inspect a 180.5M 4-stage 3D latent UNet, mute deep 3D self-attention live, and compare 30-step Rectified Flow vs. DDPM |
 | [**Mobius Dissection Lab**](https://musetee.org/playgrounds/mobius.html) | Methodology | Trim excess glue into a minimal loop without cutting trust baselines, plus problem-funnel & rebuttal cases |
@@ -21,7 +22,6 @@ Self-contained browser sandboxes (16:9 deck & scroll modes, light/dark, EN/中�
 
 | App | Area | Description |
 | --- | --- | --- |
-| [**seg2med Live Demo**](https://seg2med.musetee.org/) | Research | Try anatomy-guided CT/MR synthesis in your browser, no install needed |
 | [**MuseHive Demo**](https://musetee.org/musehive/demo/) | AI agents | Interactive browser view of multi-agent swarm coordination |
 | [**Pad Studio**](https://musetee.org/gamepad-vibe-coding/) | Tools | Web app for editing gamepad-to-IDE vibe-coding mappings |
 
