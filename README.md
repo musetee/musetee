@@ -1,8 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9a3412,100:ea580c&height=160&section=header&text=Zeyu%20Yang&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=medical%20imaging%20%C3%97%20AI%20agent%20systems&descAlignY=62&descSize=16" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9a3412,100:ea580c&height=160&section=header&text=Zeyu%20Yang&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=multimodal%20medical%20imaging&descAlignY=62&descSize=16" alt="header"/>
 
 <img src="./avatar.png" width="136" height="136" align="right" alt="Side profile of Zeyu Yang in front of a concrete gallery wall">
 
-PhD student at Heidelberg University working on multimodal medical imaging and physics-guided image processing, and exploring AI agent systems.
+PhD student at Heidelberg University working on multimodal medical imaging and physics-guided image processing.
 
 <p>
   <a href="https://musetee.org/"><img src="https://img.shields.io/badge/Personal_Site-musetee.org-ea580c?style=flat" alt="Personal Site"/></a>
@@ -17,7 +17,6 @@ PhD student at Heidelberg University working on multimodal medical imaging and p
 | Project | Description | Links |
 | --- | --- | --- |
 | [**seg2med**](https://github.com/musetee/seg2med-demo) | Anatomy-guided CT &amp; MR synthesis: unified 96³ WebGL 3D &amp; GPU DDPM explorer + 2D paintable PhysioSynth physics lab | [![Interactive 3D & 2D Lab](https://img.shields.io/badge/Interactive_3D_%26_2D_Lab-1E3A5F?style=flat)](https://seg2med.musetee.org/) [![Paper](https://img.shields.io/badge/Paper-PMB_2025-475569?style=flat)](https://doi.org/10.1088/1361-6560/ae2738) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Space-475569?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/Zeyu0601/seg2med-demo) |
-| [**Pad Studio**](https://github.com/musetee/gamepad-vibe-coding) | Web app for editing gamepad-to-IDE vibe-coding mappings | [![Web App](https://img.shields.io/badge/Web_App-2563eb?style=flat)](https://musetee.org/gamepad-vibe-coding/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-475569?style=flat&logo=github&logoColor=white)](https://github.com/musetee/gamepad-vibe-coding) |
 
 ## Interactive study notes
 
